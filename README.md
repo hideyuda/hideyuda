@@ -1,7 +1,5 @@
 ## Hidenari Yuda / 湯田英也
 
-## Hidenari Yuda / 湯田英也
-
 ### My Projects & Services
 - [SakuraAI](https://sakuraai.co)
 
