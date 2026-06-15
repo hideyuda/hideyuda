@@ -1,11 +1,14 @@
 ## Hidenari Yuda / 湯田英也
 
+## Hidenari Yuda / 湯田英也
+
 ### My Projects & Services
-- [Sakura AI](https://sakuraai.co)
+- [SakuraAI](https://sakuraai.co)
 
 ### Skills
-[![My Skills](https://skillicons.dev/icons?i=js,ts,react,go,python,nextjs,docker,gcp,github,git,mysql,postgresql,django,supabase)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=js,ts,go,python,react,nextjs,django,fastapi,docker,gcp,aws,github,git,mysql,postgresql,supabase,firebase)](https://skillicons.dev)
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=hideyuda&theme=solarized_dark)![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hideyuda&theme=solarized_dark)
+<img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=hideyuda&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
 
 ※2022~こちらのアカウントに移行しました！
