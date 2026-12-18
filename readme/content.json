@@ -1,0 +1,64 @@
+{
+  "_about": "README の画像の中身の正本。ここを直して main に push すると、Actions が assets/ の画像と README.md の目印の間を作り直す。画像の中の字は英語（名前の日本語だけは字形を同梱）。統計・OSS Contributions・スター数・言語は build.py が公開データから毎日取る",
+  "user": "hideyuda",
+  "ownOwners": ["hideyuda", "sakuraaiinc"],
+  "hero": {
+    "name": "Hidenari Yuda",
+    "nameJa": "湯田英也",
+    "role": "Founder & CEO, SakuraAI",
+    "location": "Osaka, Japan",
+    "focus": ["AI agents", "LLM applications", "Full-stack development"],
+    "link": {"label": "sakuraai.co", "url": "https://sakuraai.co"}
+  },
+  "_projects": "自分の公開リポジトリから選ぶ。wide が true なら全幅、それ以外は 2 枚ずつ半幅で並べ、余った 1 枚は全幅にする。desc を空にするとリポジトリの description を使う。スター数と言語は API から取る",
+  "projects": [
+    {
+      "repo": "datasync",
+      "category": "AI context",
+      "desc": "Sync Slack, Gmail, Drive and Calendar into a Git repository, so coding agents can read them as local context.",
+      "wide": true
+    },
+    {
+      "repo": "nonsleepcaplock",
+      "category": "macOS app",
+      "desc": "A menu bar app that turns Caps Lock into a keep-awake switch for closed-lid MacBook work.",
+      "wide": true
+    },
+    {
+      "repo": "export-private-deepwiki",
+      "category": "CLI",
+      "desc": "Export public and private DeepWiki pages and chats to Markdown."
+    },
+    {
+      "repo": "export-deepwiki-browser-extension",
+      "category": "Browser extension",
+      "desc": "Save DeepWiki pages as Markdown, one page or a whole wiki as a ZIP."
+    },
+    {
+      "repo": "Style-Bert-VITS2-API",
+      "category": "Speech synthesis",
+      "desc": "Style-Bert-VITS2 text-to-speech packaged for API and serverless deployment."
+    },
+    {
+      "repo": "live2d-react",
+      "category": "Web",
+      "desc": "A Live2D avatar in React that follows the camera."
+    }
+  ],
+  "_skills": "グループ名と項目。順に並べる",
+  "skills": [
+    {"group": "Languages", "items": ["TypeScript", "JavaScript", "Python", "Go"]},
+    {"group": "Frontend", "items": ["React", "Next.js"]},
+    {"group": "Backend", "items": ["FastAPI", "Django"]},
+    {"group": "Data", "items": ["PostgreSQL", "MySQL", "Supabase", "Firebase"]},
+    {"group": "Cloud & DevOps", "items": ["Google Cloud", "AWS", "Docker", "GitHub", "Git"]}
+  ],
+  "_timeline": "年表。{\"date\": \"2024-04\", \"title\": \"...\", \"note\": \"...\"} を新しい順に足すとカードが出る。空なら出さない",
+  "timeline": [],
+  "_links": "README の下のアイコンの行。icon は web / github / mail / x / zenn から選ぶ",
+  "links": [
+    {"label": "SakuraAI", "url": "https://sakuraai.co", "icon": "web"},
+    {"label": "GitHub (SakuraAI)", "url": "https://github.com/sakuraaiinc", "icon": "github"}
+  ],
+  "footer": {"left": "SakuraAI, Inc. · Osaka, Japan", "link": {"label": "sakuraai.co", "url": "https://sakuraai.co"}}
+}
