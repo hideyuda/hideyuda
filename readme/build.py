@@ -336,8 +336,10 @@ def card_hero(theme):
                            '.l3{animation:up .7s cubic-bezier(.2,.7,.2,1) .24s both}'
                            '.l4{animation:in .8s ease-out .5s both}'
                            '.d{animation:in 1.2s ease-out both}')
-    label = f"{h['name']} / {h['nameJa']} — {h['role']} — " + ' / '.join(h['focus'])
-    s = Svg(W, 380, theme, label, css)
+    role, location = h.get('role', ''), h.get('location', '')
+    dy = 0 if role else -48          # 肩書きの行が無ければ、その分を詰める
+    label = ' — '.join(x for x in (f"{h['name']} / {h['nameJa']}", role, ' / '.join(h['focus'])) if x)
+    s = Svg(W, 380 + dy, theme, label, css)
     s.panel()
     t = s.t
     # 右上の点の並び（名前から決まる固定の模様）
@@ -356,21 +358,23 @@ def card_hero(theme):
                     f'fill="{t["accent"]}" opacity="{op:.2f}" style="animation-delay:{(c + r) * 0.03:.2f}s" class="d"/>')
     s.add('<g>' + ''.join(dots) + '</g>')
     s.text(PAD, PAD + 18, f'@{USER}', 15, 'mono/400', 'faint', cls='l1')
-    s.text(PAD + measure(f'@{USER}  ', 15, 'mono/400'), PAD + 18, '· ' + h['location'], 15, 'mono/400', 'faint', cls='l1')
+    if location:
+        s.text(PAD + measure(f'@{USER}  ', 15, 'mono/400'), PAD + 18, '· ' + location, 15, 'mono/400', 'faint', cls='l1')
     nw = s.text(PAD, 172, h['name'], 64, 'sans/600', cls='l1')
     s.text(PAD + nw + 20, 172, h['nameJa'], 30, 'jp/400', 'sub', cls='l1')
-    s.text(PAD, 220, h['role'], 24, 'sans/400', 'sub', cls='l2')
-    s.add(f'<g class="l3"><path d="M{PAD} 262.5H{W - PAD}" stroke="{t["rule"]}"/>'
-          f'<path d="M{PAD} 262.5h56" stroke="{t["accent"]}" stroke-width="2"/></g>')
+    if role:
+        s.text(PAD, 220, role, 24, 'sans/400', 'sub', cls='l2')
+    s.add(f'<g class="l3"><path d="M{PAD} {262.5 + dy}H{W - PAD}" stroke="{t["rule"]}"/>'
+          f'<path d="M{PAD} {262.5 + dy}h56" stroke="{t["accent"]}" stroke-width="2"/></g>')
     x = PAD
     for item in h['focus']:
         w = measure(item, 15, 'mono/400') + 28
-        s.add(f'<g class="l4"><rect x="{x + .5}" y="290.5" width="{n(w)}" height="33" rx="16.5" '
+        s.add(f'<g class="l4"><rect x="{x + .5}" y="{290.5 + dy}" width="{n(w)}" height="33" rx="16.5" '
               f'fill="none" stroke="{t["stroke"]}"/></g>')
-        s.text(x + 14, 312, item, 15, 'mono/400', 'ink', cls='l4')
+        s.text(x + 14, 312 + dy, item, 15, 'mono/400', 'ink', cls='l4')
         x += w + 10
     link = h['link']['label'] + ' ↗'
-    s.text(W - PAD, 312, link, 16, 'sans/400', 'accent', anchor='end', cls='l4')
+    s.text(W - PAD, 312 + dy, link, 16, 'sans/400', 'accent', anchor='end', cls='l4')
     return s
 
 

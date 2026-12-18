@@ -1,12 +1,12 @@
 {
-  "_about": "README の画像の中身の正本。ここを直して main に push すると、Actions が assets/ の画像と README.md の目印の間を作り直す。画像の中の字は英語（名前の日本語だけは字形を同梱）。統計・OSS Contributions・スター数・言語は build.py が公開データから毎日取る",
+  "_about": "README の画像の中身の正本。ここを直して main に push すると、Actions が assets/ の画像と README.md の目印の間を作り直す。画像の中の字は英語（名前の日本語だけは字形を同梱）。統計・OSS Contributions・スター数・言語は build.py が公開データから毎日取る。hero の role（肩書きの行）と location は空なら出さない",
   "user": "hideyuda",
   "ownOwners": ["hideyuda", "sakuraaiinc"],
   "hero": {
     "name": "Hidenari Yuda",
     "nameJa": "湯田英也",
-    "role": "Founder & CEO, SakuraAI",
-    "location": "Osaka, Japan",
+    "role": "",
+    "location": "",
     "focus": ["AI agents", "LLM applications", "Full-stack development"],
     "link": {"label": "sakuraai.co", "url": "https://sakuraai.co"}
   },
@@ -60,5 +60,5 @@
     {"label": "SakuraAI", "url": "https://sakuraai.co", "icon": "web"},
     {"label": "GitHub (SakuraAI)", "url": "https://github.com/sakuraaiinc", "icon": "github"}
   ],
-  "footer": {"left": "SakuraAI, Inc. · Osaka, Japan", "link": {"label": "sakuraai.co", "url": "https://sakuraai.co"}}
+  "footer": {"left": "SakuraAI, Inc.", "link": {"label": "sakuraai.co", "url": "https://sakuraai.co"}}
 }

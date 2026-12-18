@@ -1,9 +1,9 @@
 <!-- hero:start -->
-<a href="https://sakuraai.co"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hidenari Yuda / 湯田英也 — Founder &amp; CEO, SakuraAI — AI agents / LLM applications / Full-stack development"></picture></a>
+<a href="https://sakuraai.co"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hidenari Yuda / 湯田英也 — AI agents / LLM applications / Full-stack development"></picture></a>
 <!-- hero:end -->
 
 <!-- github:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub — Contributions in the last year: 4,244 / Languages by code size in public repositories: TypeScript 33.4%, JavaScript 19.5%, Python 15.1%, Go 13.1%, Rust 7.3%, Jupyter Notebook 3.9%, Other 7.7% / Stats: Commits 197 (Own repos 167, Other repos 30); Pull requests 21 (Merged 20, Open 0); Issues 0 (Closed 0, Open 0); Stars 9 (datasync 4, export-private-deepwiki 2, go-grpc-clean 1); Repositories 46 (Original 30, Forks 16)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub — Contributions in the last year: 4,245 / Languages by code size in public repositories: TypeScript 33.4%, JavaScript 19.5%, Python 15.1%, Go 13.1%, Rust 7.3%, Jupyter Notebook 3.9%, Other 7.7% / Stats: Commits 197 (Own repos 167, Other repos 30); Pull requests 22 (Merged 20, Open 1); Issues 0 (Closed 0, Open 0); Stars 9 (datasync 4, export-private-deepwiki 2, go-grpc-clean 1); Repositories 46 (Original 30, Forks 16)"></picture>
 <!-- github:end -->
 
 <!-- projects:start -->
@@ -37,5 +37,5 @@
 <!-- links:end -->
 
 <!-- footer:start -->
-<a href="https://sakuraai.co"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer-light.svg" width="100%" alt="SakuraAI, Inc. · Osaka, Japan — sakuraai.co"></picture></a>
+<a href="https://sakuraai.co"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer-light.svg" width="100%" alt="SakuraAI, Inc. — sakuraai.co"></picture></a>
 <!-- footer:end -->
