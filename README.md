@@ -3,7 +3,7 @@
 <!-- hero:end -->
 
 <!-- github:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub — Contributions in the last year: 4,248 / Languages by code size in public repositories: TypeScript 33.2%, JavaScript 19.4%, Python 15.6%, Go 13.0%, Rust 7.3%, Jupyter Notebook 3.8%, Other 7.7% / Stats: Commits 197 (Own repos 167, Other repos 30); Pull requests 22 (Merged 21, Open 0); Issues 0 (Closed 0, Open 0); Stars 9 (datasync 4, export-private-deepwiki 2, go-grpc-clean 1); Repositories 46 (Original 30, Forks 16)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub — Contributions in the last year: 4,266 / Languages by code size in public repositories: TypeScript 33.2%, JavaScript 19.4%, Python 15.6%, Go 13.0%, Rust 7.3%, Jupyter Notebook 3.8%, Other 7.7% / Stats: Commits 200 (Own repos 170, Other repos 30); Pull requests 22 (Merged 21, Open 0); Issues 0 (Closed 0, Open 0); Stars 9 (datasync 4, export-private-deepwiki 2, go-grpc-clean 1); Repositories 46 (Original 30, Forks 16)"></picture>
 <!-- github:end -->
 
 <!-- projects:start -->
@@ -16,10 +16,10 @@
 
 <!-- oss:start -->
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img src="assets/oss-light.svg" width="100%" alt="OSS Contributions — 4 merged pull requests in other projects"></picture>
-<a href="https://github.com/tegnike/aituber-kit/pull/199"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-tegnike-aituber-kit-199-dark.svg"><img src="assets/oss-tegnike-aituber-kit-199-light.svg" width="100%" alt="tegnike/aituber-kit (1153 stars). Merged PR: #199 bg-c.jpg表記を.pngに修正 (2024-10-22)"></picture></a>
+<a href="https://github.com/tegnike/aituber-kit/pull/199"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-tegnike-aituber-kit-199-dark.svg"><img src="assets/oss-tegnike-aituber-kit-199-light.svg" width="100%" alt="tegnike/aituber-kit (1154 stars). Merged PR: #199 bg-c.jpg表記を.pngに修正 (2024-10-22)"></picture></a>
 <a href="https://github.com/remdis/remdis/pull/2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-remdis-remdis-2-dark.svg"><img src="assets/oss-remdis-remdis-2-light.svg" width="100%" alt="remdis/remdis (103 stars). Merged PR: #2 nnmnkwiiインストール時にエラーがでるため更新 (2024-08-31)"></picture></a>
 <a href="https://github.com/kunishou/databricks-dolly-15k-ja/pull/27"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-kunishou-databricks-dolly-15k-ja-27-dark.svg"><img src="assets/oss-kunishou-databricks-dolly-15k-ja-27-light.svg" width="100%" alt="kunishou/databricks-dolly-15k-ja (89 stars). Merged PR: #27 fix parentheses (2023-07-25)"></picture></a>
-<a href="https://github.com/TheAlgorithms/Go/pull/624"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-thealgorithms-go-624-dark.svg"><img src="assets/oss-thealgorithms-go-624-light.svg" width="100%" alt="TheAlgorithms/Go (18305 stars). Merged PR: #624 fix: fix deprecated rand.Seed() (2023-02-14)"></picture></a>
+<a href="https://github.com/TheAlgorithms/Go/pull/624"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-thealgorithms-go-624-dark.svg"><img src="assets/oss-thealgorithms-go-624-light.svg" width="100%" alt="TheAlgorithms/Go (18307 stars). Merged PR: #624 fix: fix deprecated rand.Seed() (2023-02-14)"></picture></a>
 <!-- oss:end -->
 
 <!-- skills:start -->
