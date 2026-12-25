@@ -3,7 +3,7 @@
 <!-- hero:end -->
 
 <!-- github:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub — Contributions in the last year: 4,276 / Languages by code size in public repositories: TypeScript 33.2%, JavaScript 19.4%, Python 15.6%, Go 13.0%, Rust 7.3%, Jupyter Notebook 3.8%, Other 7.7% / Stats: Commits 199 (Own repos 170, Other repos 29); Pull requests 22 (Merged 21, Open 0); Issues 0 (Closed 0, Open 0); Stars 9 (datasync 4, export-private-deepwiki 2, go-grpc-clean 1); Repositories 46 (Original 30, Forks 16)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub — Contributions in the last year: 4,342 / Languages by code size in public repositories: TypeScript 33.2%, JavaScript 19.4%, Python 15.6%, Go 13.0%, Rust 7.3%, Jupyter Notebook 3.8%, Other 7.7% / Stats: Commits 199 (Own repos 170, Other repos 29); Pull requests 22 (Merged 21, Open 0); Issues 0 (Closed 0, Open 0); Stars 9 (datasync 4, export-private-deepwiki 2, go-grpc-clean 1); Repositories 46 (Original 30, Forks 16)"></picture>
 <!-- github:end -->
 
 <!-- projects:start -->
